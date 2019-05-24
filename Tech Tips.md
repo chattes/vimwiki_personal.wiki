@@ -30,3 +30,10 @@ ln -s ~/dotfiles/.vimrc ~/.vimrc
 ```
 
 Profit!!
+
+### Chaining Commands
+
+Use ;
+```
+gss ; gaa ; gcmsg "Test" ; git pull ; git push
+```
